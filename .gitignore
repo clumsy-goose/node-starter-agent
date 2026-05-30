@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.edgeone/
+.env
+*.local
+uv.toml
+.DS_Store
+
+# AI assistant local instructions
+CLAUDE.md
